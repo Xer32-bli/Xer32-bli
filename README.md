@@ -1,36 +1,36 @@
-# 👋 Hi, I'm Rei
+# Hi, I'm Rei
 
 **BSIT student at ICCT Colleges, Cainta Campus (expected 2027)** looking for an IT internship where I can apply my skills in IT support, computer troubleshooting, software installation, and technical project management, while growing in DevOps and web development.
 
 ---
 
-## 🔧 What I Do
+## What I Do
 
 - **IT Support & Troubleshooting:** hardware cleaning and maintenance, OS installation and configuration, basic technical support
 - **IoT & Mobile Development:** building connected devices and mobile apps (ESP32, GPS/GSM, React Native)
 - **Web Development:** HTML/CSS, with a growing focus on modern frameworks
 - **Project Management:** Jira, Scrum, and Git/GitHub workflows
 
-## 🚀 Projects
+## Projects
 
-### 🛰️ GUARDIAN: An IoT-Based Geofencing System *(Capstone Project)*
+### GUARDIAN: An IoT-Based Geofencing System *(Capstone Project)*
 A wearable geofencing system built to help guardians monitor a child's location.
 - **Hardware:** ESP32, NEO-M8N GPS, SIM800LV2 GSM
 - **Pipeline:** ESP32 → Railway TCP Proxy → Render backend → React Native mobile app
 - **Features:** Haversine-based geofencing with dual SMS and push-notification breach alerts
 - *ICCT Colleges, Department of Computer Studies (Adviser: Mr. Jerico Vilog)*
 
-### ☀️ Solar Power Calculator: Energy Consumption & Solar Sizing Tool *(Personal Project)*
+### Solar Power Calculator: Energy Consumption & Solar Sizing Tool *(Personal Project)*
 A calculator that estimates household energy consumption and recommends an appropriate solar system size.
 
-## 💼 Experience
+## Experience
 
 | Where | Hours | What I did |
 |---|---|---|
 | **Technopos Computer Store** | 243 hrs | Computer cleaning and preventive maintenance, OS installation and configuration, supervised on-site customer support, basic troubleshooting |
 | **Marikina City Legislative Building, Office of the City Councilor** | 80 hrs | Digitized historical records into an Excel-based OPAC, monitored visitor logs, kept digital records organized and accurate |
 
-## 💻 Tech Stack
+## Tech Stack
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -43,7 +43,7 @@ A calculator that estimates household energy consumption and recommends an appro
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
 
-## 🎓 Certifications & Training
+## Certifications & Training
 
 - Participant, eGovPH Hackathon 2026, DICT (SMX Convention Center Aura, Taguig City, July 21–22, 2026)
 - English for IT: Advice and Time, Cisco Networking Academy in collaboration with OpenEDG
@@ -52,11 +52,11 @@ A calculator that estimates household energy consumption and recommends an appro
 - Certificate of Participation, CCS Seminar Series: Application Development and Emerging Technologies
 - Certificate of Completion, Project Management Essentials
 
-## 🌱 Areas of Interest
+## Areas of Interest
 
 IT Project Management · Scrum Mastery · DevOps Engineering · Web Development
 
-## 🗣️ Languages Spoken
+## Languages Spoken
 
 English (Conversational) · Filipino (Fluent)
 
