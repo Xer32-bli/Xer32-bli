@@ -1,21 +1,71 @@
-# 💫 About Me:
-Hello, I’m Rei.<br><br>I am an Information Technology Student with a strong foundation in networking, software development, and systems integration. I am passionate about building structured, efficient, and scalable solutions that follow best practices in design, implementation, and performance.<br><br>Core Competencies<br>- Software Development & System Integration<br>- Network Design & Configuration<br>- Database Management<br>- Application Architecture<br><br>Technical Skills<br>- Programming: Python, Java, C++, SQL  <br>- Web Technologies: HTML, CSS  <br>- Networking: Routing & Switching, VLANs, Subnetting  <br>- Tools: Git, GitHub, VS Code, MySQL  <br><br>I value clean code, logical problem-solving, and continuous improvement. I approach projects with a focus on reliability, structure, and long-term maintainability.<br>
+# 👋 Hi, I'm Rei
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/reynante-pimentel-4635b2352/) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Xer32-bli&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Xer32-bli&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Xer32-bli&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**BSIT student at ICCT Colleges, Cainta Campus (expected 2027)** looking for an IT internship where I can apply my skills in IT support, computer troubleshooting, software installation, and technical project management, while growing in DevOps and web development.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Xer32-bli&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🔧 What I Do
+
+- **IT Support & Troubleshooting:** hardware cleaning and maintenance, OS installation and configuration, basic technical support
+- **IoT & Mobile Development:** building connected devices and mobile apps (ESP32, GPS/GSM, React Native)
+- **Web Development:** HTML/CSS, with a growing focus on modern frameworks
+- **Project Management:** Jira, Scrum, and Git/GitHub workflows
+
+## 🚀 Projects
+
+### 🛰️ GUARDIAN: An IoT-Based Geofencing System *(Capstone Project)*
+A wearable geofencing system built to help guardians monitor a child's location.
+- **Hardware:** ESP32, NEO-M8N GPS, SIM800LV2 GSM
+- **Pipeline:** ESP32 → Railway TCP Proxy → Render backend → React Native mobile app
+- **Features:** Haversine-based geofencing with dual SMS and push-notification breach alerts
+- *ICCT Colleges, Department of Computer Studies (Adviser: Mr. Jerico Vilog)*
+
+### ☀️ Solar Power Calculator: Energy Consumption & Solar Sizing Tool *(Personal Project)*
+A calculator that estimates household energy consumption and recommends an appropriate solar system size.
+
+## 💼 Experience
+
+| Where | Hours | What I did |
+|---|---|---|
+| **Technopos Computer Store** | 243 hrs | Computer cleaning and preventive maintenance, OS installation and configuration, supervised on-site customer support, basic troubleshooting |
+| **Marikina City Legislative Building, Office of the City Councilor** | 80 hrs | Digitized historical records into an Excel-based OPAC, monitored visitor logs, kept digital records organized and accurate |
+
+## 💻 Tech Stack
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
+
+## 🎓 Certifications & Training
+
+- Participant, eGovPH Hackathon 2026, DICT (SMX Convention Center Aura, Taguig City, July 21–22, 2026)
+- English for IT: Advice and Time, Cisco Networking Academy in collaboration with OpenEDG
+- Certificate of Participation, ICCT RoboTHINKS 2025 VR COEDT (Arachnovision), Oct. 2025
+- Certificate of Participation, K8SUG Philippines #4 Meetup @ AWS, Feb. 2025
+- Certificate of Participation, CCS Seminar Series: Application Development and Emerging Technologies
+- Certificate of Completion, Project Management Essentials
+
+## 🌱 Areas of Interest
+
+IT Project Management · Scrum Mastery · DevOps Engineering · Web Development
+
+## 🗣️ Languages Spoken
+
+English (Conversational) · Filipino (Fluent)
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reynante-pimentel-4635b2352/)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xer32-bli)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Xer32-bli&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Xer32-bli&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
